@@ -25,12 +25,12 @@ doRepeat(times: 10) { (index) in
 let rndNumber: Int = randomNumber(inRange: 0...10)
 
 //with
-with(tableView) {
+with(self.headerView.tableView) {
     $0.frame = CGRect(origin: .zero, size: self.view.frame.size)
     $0.translatesAutoresizingMaskIntoConstraints = false
     $0.separatorStyle = .none
     $0.backgroundColor = .white
-}
+} //instead of writing self.headerView.tableView in each line
 
 //runOnMainThread
 runOnMainThread {

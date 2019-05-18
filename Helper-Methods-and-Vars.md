@@ -5,11 +5,11 @@
 | Method / Variable | Input list | Type / Return type | Description |
 |:---------------------------:|:------------:|:------------------:|:----------------------------------------------------------------------:|
 | `onePx` | - | `CGFloat` | Returns a `CGFloat` value representing one pixel of the main screen |
-| `doRepeat( _:, _: )` | `times: Int, action: (Int) -> Void` | - | Executes the given function `action` specified number of `times`. A zero-based index of current iteration is passed as a parameter to `action` |
-| `randomNumber( _: )` | `range: ClosedRange` | `T : SignedInteger` | Random number in range [start, end) |
-| `with<T, R>( _:, _: )` | `receiver: T, block: (T) -> R` | `R` | Calls the specified function `block` with the given `receiver` as its receiver and returns its result |
-| `runOnMainThread( _: )` | `block: () -> Void` | - | Run the sepicified function `block` in main queue |
-| `doAfter( _:, _:, _: )` | delaySeconds: Double, queue: DispatchQueue, block: () -> Void | - | Run the sepicified function `block` in the given queue `queue` with specified delay `delaySeconds`. Default queue in `main` |
+| `doRepeat(_:, _:)` | `times: Int, action: (Int) -> Void` | - | Executes the given function `action` specified number of `times`. A zero-based index of current iteration is passed as a parameter to `action` |
+| `randomNumber(_:)` | `range: ClosedRange` | `T : SignedInteger` | Random number in range [start, end) |
+| `with<T, R>(_:, _:)` | `receiver: T, block: (T) -> R` | `R` | Calls the specified function `block` with the given `receiver` as its receiver and returns its result |
+| `runOnMainThread(_:)` | `block: () -> Void` | - | Run the sepicified function `block` in main queue |
+| `doAfter(_:, _:, _:)` | delaySeconds: Double, queue: DispatchQueue, block: () -> Void | - | Run the sepicified function `block` in the given queue `queue` with specified delay `delaySeconds`. Default queue in `main` |
 
 #### Examples
 ```swift
@@ -49,11 +49,10 @@ doAfter(1.0, on: .global(qos: .default)) {
 
 ***
 
-
 ### JSON helper methods
 | Method / Variable | Input list | Type / Return type | Description |
 |:---------------------------:|:------------:|:------------------:|:----------------------------------------------------------------------:|
-| `getValue<T>( _:, _: )` | `input: Any?, subscripts: Any...` | `T?` | Extract and return value assigned by the given key sequence in `JSONObject` or `JSONArray` |
+| `getValue<T>(_:, _:)` | `input: Any?, subscripts: Any...` | `T?` | Extract and return value assigned by the given key sequence in `JSONObject` or `JSONArray` |
 
 #### Examples
 

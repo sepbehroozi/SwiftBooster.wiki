@@ -7,14 +7,14 @@
 | Method / Variable | Input list | Type / Return type | Description |
 |:------------------------------:|:----------------------------------------------------------------------------:|:------------------:|:-------------------------------------------------------------------------------------------------------------------------------------------:|
 |  `isNotEmpty` | - | `Bool` |  Indicates whether this collection has at least 1 item |
-| `mapIndexed( _: )` | `transform: (Element, Int) -> T` |  `[T]` | Same as `map( _: )` with `index` parameter |
-| `forEachIndexed( _: )` | `body: (Element, Int) -> Void` | - | Same as `forEach( _: )` with `index` parameter |
-| `reduceIndexed( _:, _: )` | `initialResult: Result, nextPartialResult: (Result, Element, Int) -> Result` | `T` | Same as `reduce` with `index` parameter |
-| `reduceRight( _:, _: )` | `initialResult: Result, nextPartialResult: (Result, Element) -> Result` | `T` | Same as `reduce` but in reverse order |
-| `reduceRightIndexed( _:, _: )` | `initialResult: Result, nextPartialResult: (Result, Element, Int) -> Result` | `T` | Same as `reduceRight` with index parameter |
-|  `getOrNull( _: )` | `index: Index` | `Element?` | Returns an element at the given `index` or `nil` if the `index` is out of bounds of this array. |
-| `getOrElse( _:, _: )` | `index: Index, defaultValue: (Index) -> Element` |  `Element` | Returns an element at the given `index` or the result of calling the `defaultValue` function if the `index` is out of bounds of this array. |
-| `filterNot( _: )` | `predicate: (Element) -> Bool` | `[Element]` | Returns a list containing all elements NOT matching the given `predicate` |
+| `mapIndexed(_:)` | `transform: (Element, Int) -> T` |  `[T]` | Same as `map(_:)` with `index` parameter |
+| `forEachIndexed(_:)` | `body: (Element, Int) -> Void` | - | Same as `forEach(_:)` with `index` parameter |
+| `reduceIndexed(_:, _:)` | `initialResult: Result, nextPartialResult: (Result, Element, Int) -> Result` | `T` | Same as `reduce` with `index` parameter |
+| `reduceRight(_:, _:)` | `initialResult: Result, nextPartialResult: (Result, Element) -> Result` | `T` | Same as `reduce` but in reverse order |
+| `reduceRightIndexed(_:, _:)` | `initialResult: Result, nextPartialResult: (Result, Element, Int) -> Result` | `T` | Same as `reduceRight` with index parameter |
+|  `getOrNull(_:)` | `index: Index` | `Element?` | Returns an element at the given `index` or `nil` if the `index` is out of bounds of this array. |
+| `getOrElse(_:, _:)` | `index: Index, defaultValue: (Index) -> Element` |  `Element` | Returns an element at the given `index` or the result of calling the `defaultValue` function if the `index` is out of bounds of this array. |
+| `filterNot(_:)` | `predicate: (Element) -> Bool` | `[Element]` | Returns a list containing all elements NOT matching the given `predicate` |
 
 <div id='id-collection-example'/>
 
@@ -120,7 +120,7 @@ let myInt = myDouble.toInt()
 | `toString()` | - | `String` | Returns a `String` representing this value |
 | `toInt64()` | - | `Int64` | Returns the `Int64` representing this `Int` |
 | `toDouble()` | - | `Double` | Returns the `Double` representing this `Int` |
-| `separateByCharacter( _: )` | `ch: String` | `String` | Returns a `String` representing this value separated by `ch` character |
+| `separateByCharacter(_:)` | `ch: String` | `String` | Returns a `String` representing this value separated by `ch` character |
 
 <div id='id-int-example'/>
 

@@ -1,14 +1,4 @@
-- [Collection](#id-collection)
-  - [Example](#id-collection-example)
-- [Bool](#id-bool)
-  - [Example](#id-bool-example)
-- [Double](#id-double)
-  - [Example](#id-double-example)
-- [Int](#id-int)
-  - [Example](#id-int-example)
-- [String](#id-string)
-  - [Example](#id-string-example)
-
+# Generic types extensions
 
 <div id='id-collection'/>
 
@@ -74,6 +64,8 @@ let item = myArray.getOrElse(10) { _ in return "defaultValue" }
 let notNullArray = intArray.filterNot { $0 == nil }
 ```
 
+***
+
 <div id='id-bool'/>
 
 ### Bool
@@ -93,6 +85,8 @@ if self.successful.not {
 }
 
 ```
+
+***
 
 <div id='id-double'/>
 
@@ -114,6 +108,8 @@ print(myDouble.toString())
 //toInt
 let myInt = myDouble.toInt()
 ```
+
+***
 
 <div id='id-int'/>
 
@@ -145,6 +141,8 @@ let myDouble = myInt.toDouble()
 //separateByCharacter
 print(myInt.separateByCharacter(ch: ",")) //10,000,000
 ```
+
+***
 
 <div id='id-string'/>
 
